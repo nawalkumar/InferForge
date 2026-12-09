@@ -1,0 +1,13 @@
+$ /usr/bin/python3 -m inference_bench benchmark --workload synthetic-matmul --backend cpu --device cpu --warmup-iterations 1 --measurement-iterations 10 --matrix-size 128 --output /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cpu-benchmark.json
+exit=0
+status: completed
+workload: synthetic-matmul v1.0.0
+backend: cpu  device: cpu  concurrency: 1
+accounting: offered=10 started=10 completed=10 failed=0 timed_out=0 cancelled=0
+measurement_window_s: 1.2392
+latency_ms: p50=121.7259 p95=132.3444 p99=132.9864 mean=123.8690 n=10
+throughput: req/s=8.0699 items/s=8.0699
+queue_wait_ms: min=0.0000 max=0.0000
+warning[latency_limited_tail_precision]: Tail percentiles (p95/p99) have limited precision with fewer than 30 samples.
+json_report: /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cpu-benchmark.json
+

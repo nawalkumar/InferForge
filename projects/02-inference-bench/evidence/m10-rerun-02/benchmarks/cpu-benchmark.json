@@ -1,0 +1,304 @@
+{
+  "accounting": {
+    "cancelled": 0,
+    "completed": 10,
+    "failed": 0,
+    "offered": 10,
+    "rejected": 0,
+    "started": 10,
+    "timed_out": 0
+  },
+  "config": {
+    "backend": "cpu",
+    "batch_size": 1,
+    "concurrency": 1,
+    "device": "cpu",
+    "measurement_iterations": 10,
+    "metadata": {},
+    "precision": null,
+    "seed": 0,
+    "straggler_grace_seconds": null,
+    "telemetry_enabled": false,
+    "telemetry_interval_ms": null,
+    "timeout_seconds": null,
+    "timing_method": "host_wall",
+    "warmup_iterations": 1,
+    "workload_id": "synthetic-matmul"
+  },
+  "created_at_utc": "2026-12-09T08:26:44.030097Z",
+  "environment": {
+    "architecture": "x86_64",
+    "colab": true,
+    "cuda_version": null,
+    "driver_version": null,
+    "extra": {},
+    "framework_name": null,
+    "framework_version": null,
+    "gpu_name": null,
+    "gpu_uuid": null,
+    "memory_total_bytes": null,
+    "package_version": "0.1.0",
+    "platform": "Linux-6.6.159+",
+    "python_version": "3.13.16"
+  },
+  "errors": [],
+  "fingerprint": {
+    "backend": "cpu",
+    "batch_size": 1,
+    "concurrency": 1,
+    "device": "cpu",
+    "device_class": "cpu",
+    "framework_major": null,
+    "framework_name": null,
+    "gpu_name": null,
+    "gpu_uuid": null,
+    "input_shape": [
+      1,
+      128,
+      128
+    ],
+    "measurement_iterations": 10,
+    "memory_total_bytes": null,
+    "model_fingerprint": null,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "precision": null,
+    "schema_version": "1.0",
+    "seed": 0,
+    "telemetry_enabled": false,
+    "telemetry_interval_ms": null,
+    "timing_method": "host_wall",
+    "warmup_iterations": 1,
+    "workload_id": "synthetic-matmul",
+    "workload_parameters": {
+      "implementation": "stdlib",
+      "matrix_size": 128,
+      "op": "matmul"
+    },
+    "workload_version": "1.0.0"
+  },
+  "latency": {
+    "availability": "available",
+    "max_ms": 133.146918,
+    "mean_ms": 123.8689717,
+    "median_ms": 121.72590349999999,
+    "min_ms": 120.526358,
+    "p50_ms": 121.72590349999999,
+    "p95_ms": 132.34444514999998,
+    "p99_ms": 132.98642343,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "sample_count": 10,
+    "stddev_definition": "population_pstdev",
+    "stddev_ms": 4.417088892121687,
+    "unavailable_reason": null
+  },
+  "measurement_window_seconds": 1.239179229,
+  "methodology": {
+    "batch_size": 1,
+    "concurrency": 1,
+    "measurement_iterations": 10,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "precision": null,
+    "seed": 0,
+    "stddev_definition": "population_pstdev",
+    "timing_method": "host_wall",
+    "warmup_iterations": 1
+  },
+  "outcomes": [
+    {
+      "completed_at_ns": 4160170268339,
+      "error_type": null,
+      "execution_wall_ms": 125.377024,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0000",
+      "started_at_ns": 4160044891315,
+      "status": "completed",
+      "submitted_at_ns": 4160044891315
+    },
+    {
+      "completed_at_ns": 4160301694638,
+      "error_type": null,
+      "execution_wall_ms": 131.363645,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0001",
+      "started_at_ns": 4160170330993,
+      "status": "completed",
+      "submitted_at_ns": 4160170330993
+    },
+    {
+      "completed_at_ns": 4160422271594,
+      "error_type": null,
+      "execution_wall_ms": 120.526358,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0002",
+      "started_at_ns": 4160301745236,
+      "status": "completed",
+      "submitted_at_ns": 4160301745236
+    },
+    {
+      "completed_at_ns": 4160544343312,
+      "error_type": null,
+      "execution_wall_ms": 122.029001,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0003",
+      "started_at_ns": 4160422314311,
+      "status": "completed",
+      "submitted_at_ns": 4160422314311
+    },
+    {
+      "completed_at_ns": 4160665805551,
+      "error_type": null,
+      "execution_wall_ms": 121.422806,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0004",
+      "started_at_ns": 4160544382745,
+      "status": "completed",
+      "submitted_at_ns": 4160544382745
+    },
+    {
+      "completed_at_ns": 4160786697851,
+      "error_type": null,
+      "execution_wall_ms": 120.852811,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0005",
+      "started_at_ns": 4160665845040,
+      "status": "completed",
+      "submitted_at_ns": 4160665845040
+    },
+    {
+      "completed_at_ns": 4160907687300,
+      "error_type": null,
+      "execution_wall_ms": 120.950691,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0006",
+      "started_at_ns": 4160786736609,
+      "status": "completed",
+      "submitted_at_ns": 4160786736609
+    },
+    {
+      "completed_at_ns": 4161030044854,
+      "error_type": null,
+      "execution_wall_ms": 122.316123,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0007",
+      "started_at_ns": 4160907728731,
+      "status": "completed",
+      "submitted_at_ns": 4160907728731
+    },
+    {
+      "completed_at_ns": 4161150790400,
+      "error_type": null,
+      "execution_wall_ms": 120.70434,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0008",
+      "started_at_ns": 4161030086060,
+      "status": "completed",
+      "submitted_at_ns": 4161030086060
+    },
+    {
+      "completed_at_ns": 4161283987894,
+      "error_type": null,
+      "execution_wall_ms": 133.146918,
+      "queue_wait_ms": 0.0,
+      "request_id": "m-0009",
+      "started_at_ns": 4161150840976,
+      "status": "completed",
+      "submitted_at_ns": 4161150840976
+    }
+  ],
+  "report_id": "7e8922d54a764d02865c910e2eaeccf9",
+  "samples": [
+    {
+      "duration_ms": 125.377024,
+      "request_id": "m-0000",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 131.363645,
+      "request_id": "m-0001",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 120.526358,
+      "request_id": "m-0002",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 122.029001,
+      "request_id": "m-0003",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 121.422806,
+      "request_id": "m-0004",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 120.852811,
+      "request_id": "m-0005",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 120.950691,
+      "request_id": "m-0006",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 122.316123,
+      "request_id": "m-0007",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 120.70434,
+      "request_id": "m-0008",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 133.146918,
+      "request_id": "m-0009",
+      "timing_method": "host_wall"
+    }
+  ],
+  "schema_name": "inferforge.inference_bench.report",
+  "schema_version": "1.0",
+  "status": "completed",
+  "telemetry": {
+    "interval_ms": null,
+    "provider": null,
+    "samples": []
+  },
+  "throughput": {
+    "availability": "available",
+    "completed_items": 10,
+    "completed_requests": 10,
+    "items_per_second": 8.069857665440258,
+    "measurement_window_seconds": 1.239179229,
+    "requests_per_second": 8.069857665440258,
+    "unavailable_reason": null
+  },
+  "timing_method": "host_wall",
+  "warnings": [
+    {
+      "code": "latency_limited_tail_precision",
+      "message": "Tail percentiles (p95/p99) have limited precision with fewer than 30 samples."
+    }
+  ],
+  "workload": {
+    "batch_size": 1,
+    "display_name": "Synthetic matrix multiply",
+    "input_shape": [
+      1,
+      128,
+      128
+    ],
+    "model_fingerprint": null,
+    "parameters": {
+      "implementation": "stdlib",
+      "matrix_size": 128,
+      "op": "matmul"
+    },
+    "precision": null,
+    "seed": 0,
+    "workload_id": "synthetic-matmul",
+    "workload_version": "1.0.0"
+  }
+}

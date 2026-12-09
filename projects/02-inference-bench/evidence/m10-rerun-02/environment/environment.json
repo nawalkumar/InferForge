@@ -1,0 +1,61 @@
+{
+  "captured_at_utc": "2026-12-09T08:26:33.034555+00:00",
+  "colab": true,
+  "cuda_nvml_correlation_cuda0": {
+    "attempted": true,
+    "cuda_uuid": "7f5897a2-7510-c83a-96bd-04da962bd3a3",
+    "method": "uuid",
+    "nvml_index": 0,
+    "nvml_uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3",
+    "ok": true,
+    "reason": null
+  },
+  "cuda_visible_devices": null,
+  "cwd": "/content/InferForge-m10-fixed",
+  "executable": "/usr/bin/python3",
+  "nvidia_smi_L": [
+    "GPU 0: Tesla T4 (UUID: GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3)"
+  ],
+  "nvidia_smi_exit": 0,
+  "nvidia_smi_path": "/opt/bin/nvidia-smi",
+  "nvml": {
+    "available": true,
+    "device_count": 1,
+    "devices": [
+      {
+        "index": 0,
+        "memory_total_bytes": 16106127360,
+        "memory_used_bytes": 472055808,
+        "name": "Tesla T4",
+        "uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3"
+      }
+    ],
+    "version": "unknown"
+  },
+  "packages": {
+    "inference_bench": "0.1.0",
+    "nvidia_ml_py": "unknown",
+    "pynvml": "unknown",
+    "torch": "2.14.1+cu130"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": {
+    "available": true,
+    "cuda_device_count": 1,
+    "cuda_is_available": true,
+    "cuda_runtime_version": "13.0",
+    "cudnn_version": 92801,
+    "devices": [
+      {
+        "index": 0,
+        "major": 7,
+        "minor": 5,
+        "name": "Tesla T4",
+        "total_memory_bytes": 15637086208,
+        "uuid": "7f5897a2-7510-c83a-96bd-04da962bd3a3"
+      }
+    ],
+    "version": "2.14.1+cu130"
+  }
+}

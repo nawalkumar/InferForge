@@ -1,0 +1,2 @@
+schema_version,report_id,status,workload_id,workload_version,backend,device,batch_size,concurrency,timing_method,offered,completed,failed,timed_out,cancelled,latency_availability,p50_ms,p95_ms,p99_ms,mean_ms,throughput_availability,requests_per_second,measurement_window_seconds
+1.0,ab44e4b57f03446ba920c4f012751b46,completed,synthetic-matmul,1.0.0,pytorch_cuda,cuda:0,1,1,host_wall,20,20,0,0,0,available,0.09268699999999999,0.11940425000000002,0.17958485,0.1013068,available,1368.3845023613185,0.014615775

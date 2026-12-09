@@ -1,0 +1,56 @@
+{
+  "backends": [
+    {
+      "available": true,
+      "devices": [
+        "cpu"
+      ],
+      "kind": "cpu",
+      "reason": null,
+      "supports_device_event_timing": false
+    },
+    {
+      "available": true,
+      "devices": [
+        "cuda:0"
+      ],
+      "kind": "pytorch_cuda",
+      "reason": null,
+      "supports_device_event_timing": false
+    }
+  ],
+  "environment": {
+    "architecture": "x86_64",
+    "colab": true,
+    "package_version": "0.1.0",
+    "platform": "Linux-6.6.159+",
+    "python_version": "3.13.16"
+  },
+  "package_version": "0.1.0",
+  "telemetry": [
+    {
+      "available": false,
+      "device_class": "cpu",
+      "probe_device": "cpu",
+      "provider": "unavailable",
+      "reason": "cpu_device_no_gpu_telemetry"
+    },
+    {
+      "available": true,
+      "device_class": "cuda",
+      "probe_device": "cuda:0",
+      "provider": "nvml",
+      "reason": null
+    }
+  ],
+  "workloads": [
+    {
+      "display_name": "Synthetic matrix multiply",
+      "parameters": [
+        "matrix_size"
+      ],
+      "workload_id": "synthetic-matmul",
+      "workload_version": "1.0.0"
+    }
+  ]
+}

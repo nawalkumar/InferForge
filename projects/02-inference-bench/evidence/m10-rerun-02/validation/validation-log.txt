@@ -1,0 +1,8 @@
+M10 validation start 2026-12-09T08:26:33.034506+00:00
+PASS prereq_cuda: cuda ok: Tesla T4
+PASS A_inspect: inspect completed
+PASS B_cuda_benchmark: status=completed completed=20
+PASS C_telemetry: samples=2 provider=nvml
+PASS D_cpu_benchmark: cpu report written
+PASS E_concurrency: concurrency=2 completed=8 failed=0 timed_out=0
+PASS F_compare: force compare produced output

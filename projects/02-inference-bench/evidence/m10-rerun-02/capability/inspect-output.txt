@@ -1,0 +1,10 @@
+inferforge-bench 0.1.0
+python=3.13.16 platform=Linux-6.6.159+ arch=x86_64
+workloads:
+  - synthetic-matmul v1.0.0 (Synthetic matrix multiply)
+backends:
+  - cpu: available; devices=[cpu]; device_event_timing=False
+  - pytorch_cuda: available; devices=[cuda:0]; device_event_timing=False
+telemetry:
+  - device_class=cpu provider=unavailable available=False reason=cpu_device_no_gpu_telemetry
+  - device_class=cuda provider=nvml available=True

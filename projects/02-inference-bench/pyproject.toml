@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "02-inference-bench"
+version = "0.1.0"
+description = "InferForge InferenceBench (Project 02): reproducible inference benchmarking and reporting."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+# Runtime dependencies stay empty: PyTorch/NVML/TensorRT are optional and lazy-loaded later.
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Private :: Do Not Upload",
+]
+
+[project.scripts]
+inferforge-bench = "inference_bench.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inference_bench"]
+
+[dependency-groups]
+test = ["pytest>=8", "pytest-cov>=5", "jsonschema>=4"]
+
+[tool.uv]
+default-groups = ["test"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib -m 'not hardware'"
+markers = [
+    "hardware: requires a real NVIDIA GPU and the requested optional backend",
+]
+
+[tool.coverage.run]
+source = ["inference_bench"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 92

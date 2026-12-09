@@ -1,0 +1,15 @@
+$ /usr/bin/python3 -m inference_bench benchmark --workload synthetic-matmul --backend pytorch_cuda --device cuda:0 --warmup-iterations 2 --measurement-iterations 20 --concurrency 1 --matrix-size 256 --telemetry --telemetry-interval-ms 100 --output /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.json --csv /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.csv --csv-mode summary
+exit=0
+status: completed
+workload: synthetic-matmul v1.0.0
+backend: pytorch_cuda  device: cuda:0  concurrency: 1
+accounting: offered=20 started=20 completed=20 failed=0 timed_out=0 cancelled=0
+measurement_window_s: 0.0146
+latency_ms: p50=0.0927 p95=0.1194 p99=0.1796 mean=0.1013 n=20
+throughput: req/s=1368.3845 items/s=1368.3845
+queue_wait_ms: min=0.0000 max=0.0000
+telemetry: provider=nvml interval_ms=100 samples=2
+warning[latency_limited_tail_precision]: Tail percentiles (p95/p99) have limited precision with fewer than 30 samples.
+json_report: /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.json
+csv_report: /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.csv
+

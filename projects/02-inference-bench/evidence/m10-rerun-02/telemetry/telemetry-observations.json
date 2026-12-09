@@ -1,0 +1,23 @@
+{
+  "configured_interval_ms": 100,
+  "device_names": [
+    "Tesla T4"
+  ],
+  "device_uuids": [
+    "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3"
+  ],
+  "elapsed_ms": [
+    0.0,
+    8.939187
+  ],
+  "observed_deltas_ms": [
+    8.939187
+  ],
+  "provider": "nvml",
+  "sample_count": 2,
+  "sampling_note": "Sampling is synchronous and interval-gated between engine ticks (DEC-M05-03). A configured 100 ms interval is not proof of a 100 ms observed cadence during long invokes.",
+  "timestamps_utc": [
+    "2026-12-09T08:26:42.049979Z",
+    "2026-12-09T08:26:42.057918Z"
+  ]
+}

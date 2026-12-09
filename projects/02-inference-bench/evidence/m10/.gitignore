@@ -1,0 +1,4 @@
+# Generated hardware evidence (keep README + this ignore file tracked).
+*
+!.gitignore
+!README.md

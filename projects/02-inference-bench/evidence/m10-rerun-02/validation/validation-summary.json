@@ -1,0 +1,72 @@
+{
+  "created_at_utc": "2026-12-09T08:26:33.034486+00:00",
+  "environment_label": "Tesla T4",
+  "milestone": "M10",
+  "notes": [
+    "GPU name suggests Tesla T4",
+    "Hardware scenarios passed locally/Colab; owner must review evidence before claiming HARDWARE_VALIDATED."
+  ],
+  "scenarios": [
+    {
+      "artifacts": [],
+      "detail": "cuda ok: Tesla T4",
+      "name": "prereq_cuda",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/capability/inspect-output.txt",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/capability/inspect.json"
+      ],
+      "detail": "inspect completed",
+      "name": "A_inspect",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.json",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.csv",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cuda-benchmark.log"
+      ],
+      "detail": "status=completed completed=20",
+      "name": "B_cuda_benchmark",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/telemetry/telemetry-observations.json",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/telemetry/telemetry-report.json"
+      ],
+      "detail": "samples=2 provider=nvml",
+      "name": "C_telemetry",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cpu-benchmark.json",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/cpu-benchmark.log"
+      ],
+      "detail": "cpu report written",
+      "name": "D_cpu_benchmark",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/concurrency-benchmark.json",
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/concurrency-benchmark.log"
+      ],
+      "detail": "concurrency=2 completed=8 failed=0 timed_out=0",
+      "name": "E_concurrency",
+      "status": "pass"
+    },
+    {
+      "artifacts": [
+        "/content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/validation/compare-force.json"
+      ],
+      "detail": "force compare produced output",
+      "name": "F_compare",
+      "status": "pass"
+    }
+  ],
+  "verdict": "PASSED_PENDING_OWNER_REVIEW"
+}

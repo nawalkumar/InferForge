@@ -1,0 +1,17 @@
+$ /usr/bin/python3 -m inference_bench benchmark --workload synthetic-matmul --backend pytorch_cuda --device cuda:0 --warmup-iterations 1 --measurement-iterations 8 --concurrency 2 --matrix-size 128 --telemetry --output /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/concurrency-benchmark.json
+exit=0
+status: completed
+workload: synthetic-matmul v1.0.0
+backend: pytorch_cuda  device: cuda:0  concurrency: 2
+accounting: offered=8 started=8 completed=8 failed=0 timed_out=0 cancelled=0
+measurement_window_s: 0.0138
+latency_ms: p50=1.1745 p95=2.5805 p99=2.8342 mean=1.2927 n=8
+throughput: req/s=578.5976 items/s=578.5976
+queue_wait_ms: min=0.0936 max=5.4131
+telemetry: provider=nvml interval_ms=100 samples=2
+warning[concurrency_not_gpu_parallelism]: Host-side concurrency does not prove overlapping GPU kernels (methodology §4.5 / DEC-M06-09).
+warning[latency_small_sample_set]: Prefer >= 10 measured samples for rough distribution claims; >= 30 recommended for p95/p99 discussion.
+json_report: /content/InferForge-m10-fixed/projects/02-inference-bench/evidence/m10-rerun-02/benchmarks/concurrency-benchmark.json
+
+/content/InferForge/projects/02-inference-bench/src/inference_bench/pytorch_backend.py:122: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:410.)
+  self._last = self._torch.matmul(self._a, self._b)

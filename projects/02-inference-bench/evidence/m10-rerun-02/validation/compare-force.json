@@ -1,0 +1,164 @@
+{
+  "compatible": false,
+  "fingerprint_differences": [
+    {
+      "field": "workload_parameters",
+      "left": {
+        "implementation": "stdlib",
+        "matrix_size": 128,
+        "op": "matmul"
+      },
+      "right": {
+        "implementation": "stdlib",
+        "matrix_size": 256,
+        "op": "matmul"
+      }
+    },
+    {
+      "field": "backend",
+      "left": "cpu",
+      "right": "pytorch_cuda"
+    },
+    {
+      "field": "device_class",
+      "left": "cpu",
+      "right": "cuda"
+    },
+    {
+      "field": "device",
+      "left": "cpu",
+      "right": "cuda:0"
+    },
+    {
+      "field": "input_shape",
+      "left": [
+        1,
+        128,
+        128
+      ],
+      "right": [
+        1,
+        256,
+        256
+      ]
+    },
+    {
+      "field": "warmup_iterations",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "field": "measurement_iterations",
+      "left": 10,
+      "right": 20
+    },
+    {
+      "field": "telemetry_enabled",
+      "left": false,
+      "right": true
+    },
+    {
+      "field": "telemetry_interval_ms",
+      "left": null,
+      "right": 100
+    },
+    {
+      "field": "gpu_name",
+      "left": null,
+      "right": "Tesla T4"
+    },
+    {
+      "field": "gpu_uuid",
+      "left": null,
+      "right": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3"
+    },
+    {
+      "field": "memory_total_bytes",
+      "left": null,
+      "right": 16106127360
+    }
+  ],
+  "forced": true,
+  "metric_deltas": [
+    {
+      "absolute_delta": -121.63321649999999,
+      "field": "latency.p50_ms",
+      "left": 121.72590349999999,
+      "ratio": 0.0007614402303450556,
+      "right": 0.09268699999999999
+    },
+    {
+      "absolute_delta": -132.22504089999998,
+      "field": "latency.p95_ms",
+      "left": 132.34444514999998,
+      "ratio": 0.0009022233601468239,
+      "right": 0.11940425000000002
+    },
+    {
+      "absolute_delta": -132.80683858,
+      "field": "latency.p99_ms",
+      "left": 132.98642343,
+      "ratio": 0.0013503998781840161,
+      "right": 0.17958485
+    },
+    {
+      "absolute_delta": -123.7676649,
+      "field": "latency.mean_ms",
+      "left": 123.8689717,
+      "ratio": 0.0008178545329766389,
+      "right": 0.1013068
+    },
+    {
+      "absolute_delta": -120.43594,
+      "field": "latency.min_ms",
+      "left": 120.526358,
+      "ratio": 0.0007501927503691765,
+      "right": 0.090418
+    },
+    {
+      "absolute_delta": -132.952288,
+      "field": "latency.max_ms",
+      "left": 133.146918,
+      "ratio": 0.0014617687207750464,
+      "right": 0.19463
+    },
+    {
+      "absolute_delta": -4.394466483652208,
+      "field": "latency.stddev_ms",
+      "left": 4.417088892121687,
+      "ratio": 0.005121565135315542,
+      "right": 0.02262240846947999
+    },
+    {
+      "absolute_delta": 1360.3146446958783,
+      "field": "throughput.requests_per_second",
+      "left": 8.069857665440258,
+      "ratio": 169.56736526116475,
+      "right": 1368.3845023613185
+    },
+    {
+      "absolute_delta": 1360.3146446958783,
+      "field": "throughput.items_per_second",
+      "left": 8.069857665440258,
+      "ratio": 169.56736526116475,
+      "right": 1368.3845023613185
+    },
+    {
+      "absolute_delta": 10.0,
+      "field": "accounting.completed",
+      "left": 10.0,
+      "ratio": 2.0,
+      "right": 20.0
+    },
+    {
+      "absolute_delta": -1.224563454,
+      "field": "measurement_window_seconds",
+      "left": 1.239179229,
+      "ratio": 0.011794722392010008,
+      "right": 0.014615775
+    }
+  ],
+  "warnings": [
+    "Forced comparison of incompatible reports; results are not equivalent configurations."
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "accounting": {
+    "cancelled": 0,
+    "completed": 8,
+    "failed": 0,
+    "offered": 8,
+    "rejected": 0,
+    "started": 8,
+    "timed_out": 0
+  },
+  "config": {
+    "backend": "pytorch_cuda",
+    "batch_size": 1,
+    "concurrency": 2,
+    "device": "cuda:0",
+    "measurement_iterations": 8,
+    "metadata": {},
+    "precision": null,
+    "seed": 0,
+    "straggler_grace_seconds": null,
+    "telemetry_enabled": true,
+    "telemetry_interval_ms": null,
+    "timeout_seconds": null,
+    "timing_method": "host_wall",
+    "warmup_iterations": 1,
+    "workload_id": "synthetic-matmul"
+  },
+  "created_at_utc": "2026-12-09T08:26:46.019983Z",
+  "environment": {
+    "architecture": "x86_64",
+    "colab": true,
+    "cuda_version": null,
+    "driver_version": null,
+    "extra": {},
+    "framework_name": null,
+    "framework_version": null,
+    "gpu_name": "Tesla T4",
+    "gpu_uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3",
+    "memory_total_bytes": 16106127360,
+    "package_version": "0.1.0",
+    "platform": "Linux-6.6.159+",
+    "python_version": "3.13.16"
+  },
+  "errors": [],
+  "fingerprint": {
+    "backend": "pytorch_cuda",
+    "batch_size": 1,
+    "concurrency": 2,
+    "device": "cuda:0",
+    "device_class": "cuda",
+    "framework_major": null,
+    "framework_name": null,
+    "gpu_name": "Tesla T4",
+    "gpu_uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3",
+    "input_shape": [
+      1,
+      128,
+      128
+    ],
+    "measurement_iterations": 8,
+    "memory_total_bytes": 16106127360,
+    "model_fingerprint": null,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "precision": null,
+    "schema_version": "1.0",
+    "seed": 0,
+    "telemetry_enabled": true,
+    "telemetry_interval_ms": null,
+    "timing_method": "host_wall",
+    "warmup_iterations": 1,
+    "workload_id": "synthetic-matmul",
+    "workload_parameters": {
+      "implementation": "stdlib",
+      "matrix_size": 128,
+      "op": "matmul"
+    },
+    "workload_version": "1.0.0"
+  },
+  "latency": {
+    "availability": "available",
+    "max_ms": 2.897612,
+    "mean_ms": 1.292742,
+    "median_ms": 1.174522,
+    "min_ms": 0.261785,
+    "p50_ms": 1.174522,
+    "p95_ms": 2.5804693000000003,
+    "p99_ms": 2.8341834599999998,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "sample_count": 8,
+    "stddev_definition": "population_pstdev",
+    "stddev_ms": 0.869987336323495,
+    "unavailable_reason": null
+  },
+  "measurement_window_seconds": 0.013826536,
+  "methodology": {
+    "batch_size": 1,
+    "concurrency": 2,
+    "measurement_iterations": 8,
+    "percentile_method": "stdlib_statistics_quantiles_inclusive_v1",
+    "precision": null,
+    "seed": 0,
+    "stddev_definition": "population_pstdev",
+    "timing_method": "host_wall",
+    "warmup_iterations": 1
+  },
+  "outcomes": [
+    {
+      "completed_at_ns": 4163265757751,
+      "error_type": null,
+      "execution_wall_ms": 1.800235,
+      "queue_wait_ms": 0.501239,
+      "request_id": "m-0001",
+      "started_at_ns": 4163263957516,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163266447508,
+      "error_type": null,
+      "execution_wall_ms": 2.897612,
+      "queue_wait_ms": 0.093619,
+      "request_id": "m-0000",
+      "started_at_ns": 4163263549896,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163266463860,
+      "error_type": null,
+      "execution_wall_ms": 0.674372,
+      "queue_wait_ms": 2.333211,
+      "request_id": "m-0002",
+      "started_at_ns": 4163265789488,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163268119181,
+      "error_type": null,
+      "execution_wall_ms": 1.62405,
+      "queue_wait_ms": 3.038854,
+      "request_id": "m-0004",
+      "started_at_ns": 4163266495131,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163268467666,
+      "error_type": null,
+      "execution_wall_ms": 1.99149,
+      "queue_wait_ms": 3.019899,
+      "request_id": "m-0003",
+      "started_at_ns": 4163266476176,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163268851285,
+      "error_type": null,
+      "execution_wall_ms": 0.367398,
+      "queue_wait_ms": 5.02761,
+      "request_id": "m-0006",
+      "started_at_ns": 4163268483887,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163268861007,
+      "error_type": null,
+      "execution_wall_ms": 0.724994,
+      "queue_wait_ms": 4.679736,
+      "request_id": "m-0005",
+      "started_at_ns": 4163268136013,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    },
+    {
+      "completed_at_ns": 4163269131167,
+      "error_type": null,
+      "execution_wall_ms": 0.261785,
+      "queue_wait_ms": 5.413105,
+      "request_id": "m-0007",
+      "started_at_ns": 4163268869382,
+      "status": "completed",
+      "submitted_at_ns": 4163263456277
+    }
+  ],
+  "report_id": "0093ee40913c4ae3a5524bb58436fee1",
+  "samples": [
+    {
+      "duration_ms": 1.800235,
+      "request_id": "m-0001",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 2.897612,
+      "request_id": "m-0000",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 0.674372,
+      "request_id": "m-0002",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 1.62405,
+      "request_id": "m-0004",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 1.99149,
+      "request_id": "m-0003",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 0.367398,
+      "request_id": "m-0006",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 0.724994,
+      "request_id": "m-0005",
+      "timing_method": "host_wall"
+    },
+    {
+      "duration_ms": 0.261785,
+      "request_id": "m-0007",
+      "timing_method": "host_wall"
+    }
+  ],
+  "schema_name": "inferforge.inference_bench.report",
+  "schema_version": "1.0",
+  "status": "completed",
+  "telemetry": {
+    "interval_ms": 100,
+    "provider": "nvml",
+    "samples": [
+      {
+        "availability": "available",
+        "device_name": "Tesla T4",
+        "device_uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3",
+        "elapsed_ms": 0.0,
+        "gpu_utilization_percent": 0.0,
+        "memory_total_bytes": 16106127360,
+        "memory_used_bytes": 614662144,
+        "power_watts": 28.127,
+        "provider": "nvml",
+        "temperature_c": 36.0,
+        "timestamp_utc": "2026-12-09T08:26:46.008248Z",
+        "unavailable_reason": null
+      },
+      {
+        "availability": "available",
+        "device_name": "Tesla T4",
+        "device_uuid": "GPU-7f5897a2-7510-c83a-96bd-04da962bd3a3",
+        "elapsed_ms": 14.163183,
+        "gpu_utilization_percent": 0.0,
+        "memory_total_bytes": 16106127360,
+        "memory_used_bytes": 652410880,
+        "power_watts": 28.127,
+        "provider": "nvml",
+        "temperature_c": 36.0,
+        "timestamp_utc": "2026-12-09T08:26:46.018932Z",
+        "unavailable_reason": null
+      }
+    ]
+  },
+  "throughput": {
+    "availability": "available",
+    "completed_items": 8,
+    "completed_requests": 8,
+    "items_per_second": 578.5975605169654,
+    "measurement_window_seconds": 0.013826536,
+    "requests_per_second": 578.5975605169654,
+    "unavailable_reason": null
+  },
+  "timing_method": "host_wall",
+  "warnings": [
+    {
+      "code": "concurrency_not_gpu_parallelism",
+      "message": "Host-side concurrency does not prove overlapping GPU kernels (methodology \u00a74.5 / DEC-M06-09)."
+    },
+    {
+      "code": "latency_small_sample_set",
+      "message": "Prefer >= 10 measured samples for rough distribution claims; >= 30 recommended for p95/p99 discussion."
+    }
+  ],
+  "workload": {
+    "batch_size": 1,
+    "display_name": "Synthetic matrix multiply",
+    "input_shape": [
+      1,
+      128,
+      128
+    ],
+    "model_fingerprint": null,
+    "parameters": {
+      "implementation": "stdlib",
+      "matrix_size": 128,
+      "op": "matmul"
+    },
+    "precision": null,
+    "seed": 0,
+    "workload_id": "synthetic-matmul",
+    "workload_version": "1.0.0"
+  }
+}
